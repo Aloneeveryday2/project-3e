@@ -1,0 +1,10 @@
+[
+  {
+    "type": "sqlite",
+    "path": "/Users/christ-axel/Desktop/project 3e/3e/database/database.sqlite"
+  },
+  {
+    "type": "sqlite",
+    "path": "/Users/christ-axel/Desktop/project 3e/3e/database/database2.sqlite"
+  }
+]
